@@ -63,6 +63,7 @@ See also https://github.com/aviaryan/awesome-no-login-web-apps for a more compre
 * [Picmunge](https://picmunge.cvservant.com/) - Image transformation pipeline.
 * [Wishlephant](https://wishlephant.com) - A wishlist service, simply create a wishlist, add links to everything you want, share it with friends and family.
 * [Kinopio](https://kinopio.club/) - Get your thoughts out and visually connect them together: notes, mind-mapping, mood boards, meetings, collaborating.
+* [Friends Fill My Advent](https://friendsfillmyadvent.com) - Collaborative December advent calendar (7, 12, or 24 doors) where friends leave private daily notes and stickers via a shared link with zero accounts or email sign-up.
 
 ## Contribute
 Please contribute! Open a PR and we'll discuss it or merge it. If you're opening a PR, please ensure all formatting is ok.
